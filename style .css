@@ -1,0 +1,590 @@
+.body{
+    background-color: black;
+
+}
+.nav_bar{
+    height: 45px;
+    width: auto;
+    border: 2px solid;
+    box-shadow: 5px 5px 10px;
+    background-color:rgb(20, 5, 5);
+}
+.website_name{
+    color: white;
+    position: relative;
+    bottom: 90px;
+    left: 50px;
+    font-family: "Rubik 80s Fade", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 10px;
+
+}
+.titan_folio_logo{
+    position: relative;
+    bottom: 40px;
+}
+a{
+    font-size: 20px;
+    text-decoration: none;
+    color: white;
+}
+.home_link{
+    position: relative;
+    bottom: 130px;
+    left: 45%; 
+}
+.home_link:hover{
+    height: auto;
+    width: 60px;
+    color: white;
+    color: blue;
+    border: 2px solid blue;
+    padding: 5px;
+    border-radius: 26px;
+}
+.about_link{
+    position: relative;
+    bottom: 152px;
+    left:55% ;
+}
+.about_link:hover{
+    height: auto;
+    width: 60px;
+    color: white;
+    color: blue;
+    border: 2px solid blue;
+    padding: 5px;
+    border-radius: 26px;
+}
+.skills_link{
+    position: relative;
+    bottom: 174px;
+    left: 50%;
+}
+.skills_link:hover{
+    height: auto;
+    width: 60px;
+    color: white;
+    color: blue;
+    border: 2px solid blue;
+    padding: 5px;
+    border-radius: 26px;
+}
+.journey_link{
+    position: relative;
+    bottom: 197px;
+    left: 60%;
+}
+.journey_link:hover{
+    height: auto;
+    width: 60px;
+    color: white;
+    color: blue;
+    border: 2px solid blue;
+    padding: 5px;
+    border-radius: 26px;
+}
+.portfolio_link{
+    position: relative;
+    bottom: 218px;
+    left: 66%;
+}
+.portfolio_link:hover{
+    height: auto;
+    width: 60px;
+    color: white;
+    color: blue;
+    border: 2px solid blue;
+    padding: 5px;
+    border-radius: 26px;
+}
+.contact_link{
+    position: relative;
+    bottom: 241px;
+    left: 72%;
+}
+.contact_link:hover{
+    height: auto;
+    width: 60px;
+    color: white;
+    color: blue;
+    border: 2px solid blue;
+    padding: 5px;
+    border-radius: 26px;
+}
+.content1{
+    position: relative;
+    bottom: 230px;
+    height: 600px;
+    width: 100%;
+    border: 2px solid rgb(16, 14, 14);
+    background-image:url(./photo-1622737133809-d95047b9e673.jpeg);
+    color: white;
+    text-align: center;
+    font-family: "Rubik 80s Fade", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+    position: relative;
+}   
+.content_para{
+    font-size: 25px;
+    color: skyblue;
+}
+.content_para_1{
+    font-size: 15px;
+}
+.my_work{
+    height: 45px;
+    width: 150px;
+    border: 2px solid purple;
+    background-color: rgb(7, 7, 63);
+    border-radius: 45px;
+    position: relative;
+    top: 5px;
+    left: 600px;
+    
+}
+.my_work:hover{
+    border-radius: 45px;
+    color: skyblue;
+    background-color: skyblue;
+    background-image: radial-gradient(red, green,blue);
+    box-shadow: 10px 10px 10px;
+}
+#lets_talk{
+    height: 45px;
+    width: 110px;
+    border: 2px solid purple;
+    background-color: rgb(7, 7, 63);
+    border-radius: 45px;
+    text-align: center;
+    position: relative;
+    bottom: 42px;
+    left: 780px;
+    font-family: "Rubik 80s Fade", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+#lets_talk:hover{
+    background-color: skyblue;
+    color: skyblue;
+    background-image:radial-gradient(red,green,blue);
+    box-shadow: 10px 10px 10px;
+}
+.tile_1{
+    height: 150px;
+    width: 150px;
+    border: 2px solid darkblue;
+    background-color: rgb(7, 7, 63);
+    box-shadow: 10px 10px 10px midnightblue;
+    position: relative;
+    left: 30%;
+    border-radius: 20px;
+    size: 50px;
+}
+.no_of_project{
+    font-size: 20px;
+}
+.project{
+    font-size: 14px;
+    position: relative;
+    bottom: 20px;
+}
+.tile_2{
+    height: 150px;
+    width: 150px;
+    border: 2px solid darkblue;
+    background-color: rgb(7, 7, 63);
+    position: relative;
+    bottom: 153px;
+    left: 43%;
+    border-radius: 20px;
+    size: 50px;
+    box-shadow: 10px 10px 10px midnightblue;
+}
+.year_experence{
+    font-size: 20px;
+}
+.Years{
+    font-size: 14px;
+    position: relative;
+    bottom: 20px;
+}
+.tile_3{
+    height: 150px;
+    width: 150px;
+    border: 2px solid darkblue;
+    background-color: rgb(7, 7, 63);
+    position: relative;
+    bottom: 305px;
+    left: 56%;
+    border-radius:20px;
+    box-shadow: 10px 10px 10px midnightblue;
+}
+.no_of_clients{
+    font-size: 20px;
+}
+.clients_no{
+    font-size: 15px;
+    position: relative;
+    bottom: 20px;
+}
+.about_section{
+    height: 750px;
+    width: auto;
+    border-radius: 10px ;
+    border: 2px solid black;
+    position: relative;
+    bottom: 230px;
+    background-image: linear-gradient(to bottom,black,black,aqua);
+}
+.about_me_heading{
+    color: white;
+    font-family: "Rubik 80s Fade", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+    font-size: 28px;
+    text-align: center;
+}
+.about_para{
+    color:aqua;
+    text-align: center;
+}
+.img_scale{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    border-radius: 100px;
+}
+img{
+    border-radius: 50%;
+}
+.about_para{
+    font-size: 20px;
+}
+.my_journey{
+    color: white;
+    position: relative;
+    bottom: 200px;
+    left: 32%;
+    font-size: 20px;
+    font-family: "Rubik 80s Fade", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+.my_para1{
+    height: auto;
+    width: 723px;
+    color: white;
+    position: relative;
+    bottom: 195px;
+    left: 32%;
+}
+.my_para2{
+    color: white;
+    height: auto;
+    width: 713px;
+    position: relative;
+    bottom: 175px;
+    left: 32%;
+}
+.mission_box{
+    height: 100px;
+    width: 600px;
+    padding-left: 10px;
+    padding-top: 10px;
+    border: 2px solid darkblue;
+    border-radius: 10px;
+    position: relative;
+    bottom: 105px;
+    left: 45px;
+    background-color: rgb(7, 7, 63);
+    box-shadow: 10px 10px 10px;
+    padding: 30px;
+}
+.mission_logo{
+    position: relative;
+    left: -2px;
+}
+.mission{
+    color: white;
+    font-family: "Rubik 80s Fade", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    position: relative;
+    bottom:53px;
+    left:30px ;
+    padding: none;
+}
+.mission_tile_1{
+    position: relative;
+    right: 25px;
+}
+.vision_box{
+    height: 100px;
+    width: 600px;
+    padding-left: 10px;
+    padding-top: 10px;
+    border: 2px solid darkblue;
+    border-radius: 10px;
+    position: relative;
+    left: 750px;
+    bottom: 265px;
+    background-color: rgb(7, 7, 63);
+    box-shadow: 10px 10px ;
+    padding: 30px;
+}
+.vision{
+    color: white;
+    position: relative;
+    bottom: 50px;
+    left: 34px;
+    font-family: "Rubik 80s Fade", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+.vision_tile_1{
+    position: relative;
+    right: 25px;
+}
+.skills_Expertise{
+    height: 800px;
+    width: auto;
+    border-radius: 10px ;
+    border: 2px solid black;
+    position: relative;
+    bottom: 230px;
+    background-image: linear-gradient(to bottom,black,black,aqua);
+}
+.skills_heading{
+    color: white;
+    text-align: center;
+    font-family: "Rubik 80s Fade", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+}
+.skills_para{
+    font-size: large;
+    color: aqua;
+}
+.circle_1{
+    height: 80px;
+    width: 80px;
+    border: 2px solid rgb(245, 1, 1);
+    position: relative;
+    left: 195px;
+    border-radius: 50px;
+}
+.circle_2{
+    height: 80px;
+    width: 80px;
+    border: 2px solid rgb(247, 158, 158);
+    position: relative;
+    left: 15px;
+    top: 45px;
+    border-radius: 50px;
+}
+.circle_3{
+    height: 80px;
+    width: 80px;
+    border: 2px solid rgb(236, 96, 96);
+    position: relative;
+    bottom: 37px;
+    left: 405px;
+    border-radius: 50px;
+}
+.circle_4{
+    height: 80px;
+    width: 80px;
+    border: 2px solid rgb(249, 9, 9);
+    position: relative;
+    left: 13px;
+    top: 30px;
+    border-radius: 50px;
+}
+.circle_5{
+    height: 80px;
+    width: 80px;
+    border:2px solid yellow;
+    position: relative;
+    left: 400px;
+    bottom: 40px;
+    border-radius: 50px;
+}
+.circle_6{
+    height: 80px;
+    width: 80px;
+    border:2px solid green;
+    position: relative;
+    left: 195px;
+    top: 3px;
+    border-radius: 52px;
+}
+.main_circle{
+    position: relative;
+    bottom: 300px;
+    left: 190px;
+}
+.skills_logo1{
+    height:500px;
+    width: 500px;
+    background-image: linear-gradient(to bottom,black,black,aqua);
+    border-radius: 250px;
+}
+.skills_tile_1{
+    color: white;
+    height: auto;
+    width: 450px;
+    border: 2px solid rgb(7, 7, 63);
+    background-color: rgb(7, 7, 63);
+    border-radius: 20px;
+    border-left:4px solid lightblue;
+    position: relative;
+    bottom: 500px;
+    left: 800px;
+    padding-left: 20px;
+}
+.skills_tile_1_para{
+    color: aqua;
+}
+.skills_tile_2{
+    color: white;
+    height: auto;
+    width: 450px;
+    border: 2px solid rgb(7, 7, 63);
+    background-color: rgb(7, 7, 63);
+    border-radius: 20px;
+    border-left:4px solid lightblue;
+    position: relative;
+    bottom: 470px;
+    left: 800px;
+    padding-left: 20px;
+}
+.skills_tile_2_para{
+    color: aqua;
+}
+.skills_tile_3{
+    color: white;
+    height: auto;
+    width: 450px;
+    border: 2px solid rgb(7, 7, 63);
+    background-color: rgb(7, 7, 63);
+    border-radius: 20px;
+    border-left:4px solid lightblue;
+    position: relative;
+    bottom: 440px;
+    left: 800px;
+    padding-left: 20px;
+}
+.skills_tile_3_para{
+    color: aqua;
+}
+.skills_tile_4{
+    color: white;
+    height: auto;
+    width: 450px;
+    border: 2px solid rgb(7, 7, 63);
+    background-color: rgb(7, 7, 63);
+    border-radius: 20px;
+    border-left:4px solid lightblue;
+    position: relative;
+    bottom: 410px;
+    left: 800px;
+    padding-left: 20px;
+}
+.skills_tile_4_para{
+    color: aqua;
+}
+.lets_creat{
+    height: 750px;
+    width: auto;
+    background-image: url(./solid-painted-concrete-wall-textured-backdrop_53876-110679.avif);
+    position: relative;
+    bottom: 230px;
+    font-size: 30px;
+    background-size: 500px;
+    
+}
+.lets_creat_together{
+    color: white;
+    text-align: center;
+    font-family: "Rubik 80s Fade", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    
+}
+.lets_creat_together_para{
+    color: aqua;
+    font-size: large;
+}
+.lets_tile_1{
+    color: white;
+    height:auto;
+    width: 420px;
+    border: 2px solid rgb(7, 7, 63);
+    font-family: "Rubik 80s Fade", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    border-radius: 30px;
+    padding: 10px;
+    position: relative;
+    left: 45px;
+    background-color: rgb(7, 7, 63);
+    box-shadow: 10px 10px 10px black;
+}
+.lets_tile_1_main_heading{
+   font-size: 20px;
+}
+.lets_tile_1_para{
+    color: rgb(183, 169, 229);
+    font-size: 15px;
+}
+.lets_tile_1_heading{
+    font-size: 15px;
+    color: white;
+}
+.lets_tile_1_para1{
+    color: aqua;
+}
+.lets_tile_1_heading_2{
+    color: white;
+}
+.lets_tile_1_para2{
+    color: aqua;
+}
+.lets_tile_2{
+    height: auto;
+    width: 400px;
+    border: 2px solid rgb(9.9,72);
+    position: relative;
+    padding: 20px;
+    border-radius: 30px;
+    box-shadow: 10px 10px 10px black;
+    left: 800px;
+    bottom: 460px;
+    background-color: rgb(9, 9, 72) ;
+}
+input, textarea{
+    width: 94%;
+    border: 2px solid red;
+    border-radius: 10px;
+    padding: 10px;
+    color: red;
+    background-color: rgb(7, 7, 63);
+    font-size: 16px;
+}
+textarea{
+    height: 100px;
+}
+button{
+    width: 99%;
+    border: 2px solid red;
+    padding: 10px;
+    color: red;
+    background-color: rgb(9,9,72);
+    font-size: 20px;
+}
